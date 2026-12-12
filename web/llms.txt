@@ -1,0 +1,27 @@
+# FLYBY Cafe (استراحة تستحق الحب / A Stop Worth Loving)
+
+> FLYBY is a premier specialty coffee house and artisan bakery chain across the United Arab Emirates (UAE). Offering signature espresso beverages, V60 single-origin pour-overs, spanish lattes, cold brews, matcha, and fresh French pastries.
+
+## Core Features & Navigation
+- [Home Page](https://flybyuae.web.app/): Brand introduction, hero offers, featured products, nearest branch locator.
+- [Specialty Coffee & Bakery Menu](https://flybyuae.web.app/menu): Full interactive catalog categorized by Hot Coffee, Cold Drinks, Desserts & Bakery.
+- [Exclusive Offers](https://flybyuae.web.app/offers): Active bundle promotions, seasonal specials, and loyalty discounts.
+- [Branch Locations](https://flybyuae.web.app/branches): Store locator across Dubai, Abu Dhabi, Sharjah, and Al Ain with GPS directions and working hours.
+- [Order Cart & Direct WhatsApp Checkout](https://flybyuae.web.app/cart): Seamless order customization and instant WhatsApp order placement.
+- [About FLYBY](https://flybyuae.web.app/about): Our heritage, bean sourcing, and brand mission.
+- [Contact Us](https://flybyuae.web.app/contact): Customer service, feedback, and inquiry form.
+
+## Brand Identity & Media Assets
+- Official Domain: https://flybyuae.web.app/
+- Official Logo: https://flybyuae.web.app/logo
+- Official Banner Cover: https://flybyuae.web.app/cover
+- Primary Colors: Burgundy `#3D111A`, Cream `#EEEBDD`, Golden Brass `#A88419`
+- Operating Hours: 7:00 AM – 12:00 AM Daily
+- Contact WhatsApp: +971 50 123 4567
+
+## Popular Specialty Products
+- **Spanish Latte**: Espresso blended with sweetened condensed milk and silky steamed milk (AED 22.00).
+- **V60 Ethiopian Yirgacheffe**: Single-origin specialty pour-over with floral jasmine and bergamot notes (AED 26.00).
+- **Matcha Latte**: Ceremonial grade Japanese matcha with choice of oat or fresh milk (AED 24.00).
+- **Artisan Chocolate Almond Croissant**: Flaky French butter croissant filled with dark chocolate and toasted almond flakes (AED 16.00).
+- **Classic Soft Cookies & Madeleines**: Freshly baked daily in-house (AED 12.00 - 15.00).
